@@ -212,6 +212,12 @@
                         "debug"
                     ],
                     "default": "warn"
+                },
+                "solargraph.testTimeout": {
+                    "type": "integer",
+                    "description": "Timeout in seconds for running RSpec tests.",
+                    "default": 30,
+                    "minimum": 5
                 }
             }
         },
@@ -254,6 +260,11 @@
             {
                 "command": "solargraph.environment",
                 "title": "Get environment info",
+                "category": "Solargraph"
+            },
+            {
+                "command": "solargraph.runRspec",
+                "title": "Run RSpec",
                 "category": "Solargraph"
             }
         ],
